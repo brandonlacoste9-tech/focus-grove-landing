@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus Grove • Plant Focus. Grow Your Day.</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body { font-family: 'Inter', system-ui, sans-serif; }
+    .hero-bg { background: linear-gradient(135deg, #0a0f0a, #112211); }
+    .accent { color: #228B22; }
+    .tree { animation: grow 4s ease-in-out infinite alternate; }
+    @keyframes grow { from { transform: scale(0.95); } to { transform: scale(1.05); } }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white">
+  <!-- Hero -->
+  <section class="hero-bg min-h-screen flex items-center pt-20">
+    <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+      <div>
+        <h1 class="text-6xl md:text-7xl font-bold leading-tight">Plant Focus.<br>Grow Your Day.</h1>
+        <p class="mt-6 text-xl text-zinc-400">Stay off your phone for 25 minutes, watch your tree thrive. Get distracted? It withers. Build a virtual forest while crushing procrastination.</p>
+        <div class="mt-10 flex flex-wrap gap-4">
+          <a href="#" class="bg-white text-black px-8 py-4 rounded-2xl font-semibold flex items-center gap-3 hover:scale-105 transition">
+            <i class="fab fa-apple"></i> Download on App Store
+          </a>
+          <a href="#" class="border border-white/50 px-8 py-4 rounded-2xl font-semibold flex items-center gap-3 hover:bg-white/10 transition">
+            <i class="fab fa-google-play"></i> Get on Play Store
+          </a>
+        </div>
+      </div>
+      <div class="relative">
+        <img src="https://picsum.photos/id/1015/600/700" alt="App Mockup" class="rounded-3xl shadow-2xl border border-white/10">
+        <div class="absolute -top-6 -right-6 bg-zinc-900 p-4 rounded-2xl border border-[#228B22]/30">
+          <div class="text-[#228B22] text-2xl font-mono">25:00</div>
+          <div class="text-sm">Tree growing...</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="py-24 bg-black">
+    <div class="max-w-7xl mx-auto px-6">
+      <h2 class="text-4xl font-bold text-center mb-16">Focus. Grow. Repeat.</h2>
+      <div class="grid md:grid-cols-4 gap-8">
+        <div class="bg-zinc-900 p-8 rounded-3xl hover:border-[#228B22] border border-transparent transition">
+          <h3 class="text-xl font-semibold accent">Gamified Focus</h3>
+          <p class="mt-3 text-zinc-400">Plant a tree. Set Pomodoro timer. Stay focused — it grows.</p>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-3xl hover:border-[#228B22] border border-transparent transition">
+          <h3 class="text-xl font-semibold accent">Daily Forest</h3>
+          <p class="mt-3 text-zinc-400">Build streaks. Unlock trees & skins.</p>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-3xl hover:border-[#228B22] border border-transparent transition">
+          <h3 class="text-xl font-semibold accent">Stats & Goals</h3>
+          <p class="mt-3 text-zinc-400">Track time saved, share your forest.</p>
+        </div>
+        <div class="bg-zinc-900 p-8 rounded-3xl hover:border-[#228B22] border border-transparent transition">
+          <h3 class="text-xl font-semibold accent">Team Mode</h3>
+          <p class="mt-3 text-zinc-400">Focus together with friends.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="py-20 bg-zinc-950">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <div class="space-y-12">
+        <div>"Saved 2 hours/day and my forest looks epic!" – Sarah K.</div>
+        <div>"Best Pomodoro app ever. The wither effect actually works." – Mike T.</div>
+        <div>"Accountability with friends = unstoppable." – Priya L.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-black py-12 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-6 text-center text-zinc-500 text-sm">
+      © Focus Grove • Privacy • Terms
+    </div>
+  </footer>
+</body>
+</html>
